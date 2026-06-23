@@ -9,21 +9,21 @@ Pas de blabla, pas de logiciel payant : que des étapes claires que tu peux suiv
 
 | Problème | Tuto |
 |----------|------|
-| 🐌 Mon PC est lent | [Lire →](windows/pc-lent.md) |
-| ⬛ Écran noir au démarrage | [Lire →](windows/ecran-noir.md) |
-| 🔇 Plus de son | [Lire →](windows/pas-de-son.md) |
-| 🔄 Windows Update bloqué | [Lire →](windows/windows-update-bloque.md) |
-| 📶 Le Wi-Fi ne se connecte pas | [Lire →](windows/wifi-ne-se-connecte-pas.md) |
+| 🐌 Mon PC est lent | [Lire →](pc-lent.md) |
+| ⬛ Écran noir au démarrage | [Lire →](ecran-noir.md) |
+| 🔇 Plus de son | [Lire →](pas-de-son.md) |
+| 🔄 Windows Update bloqué | [Lire →](windows-update-bloque.md) |
+| 📶 Le Wi-Fi ne se connecte pas | [Lire →](wifi-ne-se-connecte-pas.md) |
 
 ## 🍎 Mac
 
 | Problème | Tuto |
 |----------|------|
-| 🐌 Mac lent / roue multicolore | [Lire →](mac/mac-lent.md) |
-| 🔥 Mac qui chauffe | [Lire →](mac/surchauffe.md) |
-| 🔋 Batterie qui se vide vite | [Lire →](mac/batterie.md) |
-| 🆘 Mode sans échec & Recovery | [Lire →](mac/mode-sans-echec-recovery.md) |
-| 💾 Stockage plein | [Lire →](mac/stockage-plein.md) |
+| 🐌 Mac lent / roue multicolore | [Lire →](mac-lent.md) |
+| 🔥 Mac qui chauffe | [Lire →](surchauffe.md) |
+| 🔋 Batterie qui se vide vite | [Lire →](batterie.md) |
+| 🆘 Mode sans échec & Recovery | [Lire →](mode-sans-echec-recovery.md) |
+| 💾 Stockage plein | [Lire →](stockage-plein.md) |
 
 ---
 
