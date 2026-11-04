@@ -31,9 +31,9 @@ Pas de blabla, pas de logiciel payant : que des étapes claires que tu peux suiv
 
 Si ces tutos t'ont aidé, viens dire bonjour sur mon profil Steam :
 
-### 👉 [MON PROFIL STEAM](https://steamcommunity.com/id/TON_PSEUDO_ICI)
+### 👉 [MON PROFIL STEAM](https://steamcommunity.com/id/bikettetag/)
 
-> ⚠️ Remplace le lien ci-dessus par l'URL de ton vrai profil Steam.
+
 
 ---
 
